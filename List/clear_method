@@ -1,0 +1,5 @@
+this_set = ["a","b","C","c","d"]
+
+this_set.clear()
+
+print(this_set)
